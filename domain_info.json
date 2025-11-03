@@ -1,0 +1,49 @@
+{
+  "domains": [
+    {
+      "name": "Frontur",
+      "description": "Data related to the origin of the tourists coming to the Balearic Islands.",
+      "urls": {
+        "es": "https:/frontur/es",
+        "en": "https:/frontur/en",
+        "ca": "https:/frontur/ca"
+      }
+    },
+    {
+      "name": "Egatur",
+      "description": "Data related to the spending habits of the tourists coming to the Balearic Islands.",
+      "urls": {
+        "es": "https:/egatur/es",
+        "en": "https:/egatur/en",
+        "ca": "https:/egatur/ca"
+      }
+    },
+    {
+      "name": "Biodiversity",
+      "description": "Data related to the territory, marine ecosystem and local fauna and flora protection in the Balearic Islands.",
+      "urls": {
+        "es": "https://www.stomallorca.com/es/datos/cuadros-de-mando/biodiversidad-y-proteccion-de-la-naturaleza/",
+        "en": "https://www.stomallorca.com/es/datos/cuadros-de-mando/biodiversidad-y-proteccion-de-la-naturaleza/",
+        "ca": "https://www.stomallorca.com/es/datos/cuadros-de-mando/biodiversidad-y-proteccion-de-la-naturaleza/"
+      }
+    },
+    {
+      "name": "Energy",
+      "description": "Data related to the energy consumption and production in the Balearic Islands.",
+      "urls": {
+        "es": "https:/energy/es",
+        "en": "https:/energy/en",
+        "ca": "https:/energy/ca"
+      }
+    },
+    {
+      "name": "Innovation",
+      "description": "Data related to the corporative innovation, scientific activity and research and development in the Balearic Islands",
+      "urls": {
+        "es": "https:/innovation/es",
+        "en": "https:/innovation/en",
+        "ca": "https:/innovation/ca"
+      }
+    }
+  ]
+}

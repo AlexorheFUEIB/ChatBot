@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chatbot STO</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<button id="chatbot-button" class="chatbot-button">💬</button>
+
+<div id="chatbot-container" class="chatbot-container hidden">
+  <div class="chatbot-header">
+    <h4>Asistente Virtual</h4>
+    <button id="close-chat" class="close-chat">&times;</button>
+  </div>
+
+  <div id="chatbot-messages"></div>
+
+  <form id="chatbot-form" class="chatbot-form">
+    <input id="chatbot-input" type="text" placeholder="Escribe tu mensaje..." autocomplete="off" />
+    <button type="submit" id="chatbot-send">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="white" width="18px" height="18px">
+        <path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/>
+      </svg>
+    </button>
+  </form>
+</div>
+
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+[project]
+name = "sto-chatbot"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Frankwii", email = "frank.william.hammond@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "aiohttp>=3.12.15",
+    "azure-ai-inference>=1.0.0b9",
+    "azure-identity>=1.25.0",
+    "dotenv>=0.9.9",
+    "fastapi[standard]>=0.116.1",
+    "groq>=0.31.0",
+    "mirascope[azure,tenacity]==1.25",
+    "openai>=1.99.9",
+    "orjson>=3.11.1",
+    "pydantic>=2.11.7",
+    "pytest-asyncio>=1.2.0",
+    "slowapi>=0.1.9",
+]
+
+[project.scripts]
+sto-chatbot = "sto_chatbot:main"
+
+[build-system]
+requires = ["uv_build>=0.8.3,<0.9.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=8.4.1",
+    "pytest-xdist>=3.8.0",
+]
+
+[tool.pytest.ini_options]
+markers = [
+    "api: marks tests that make API calls (deselect with '-m \"not api\"')",
+]
+
+[tool.pyright]
+include = ["src", "tests"]
